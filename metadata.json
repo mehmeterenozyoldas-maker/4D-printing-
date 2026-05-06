@@ -1,0 +1,5 @@
+{
+  "name": "4D Printed Origami",
+  "description": "A WebGL visualization of a stimuli-responsive self-folding polymer sheet using Three.js and parametric geometry.",
+  "requestFramePermissions": []
+}
